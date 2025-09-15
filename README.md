@@ -65,4 +65,4 @@ php artisan test
 
 ## Lizenz
 
-Dieses Projekt steht unter der MIT-Lizenz. Siehe [LICENSE](LICENSE).
+Die Nutzung, Veränderung oder Weitergabe dieser Software ist nur mit ausdrücklicher schriftlicher Genehmigung des Entwicklers Jan P. Behrens (Bitka.de) gestattet. Siehe [LICENSE](LICENSE).
